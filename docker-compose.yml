@@ -1,0 +1,8 @@
+services:
+
+  web:
+    build: ./web
+    container_name: web04-web
+
+    ports:
+      - "8084:80"

@@ -1,0 +1,8 @@
+{
+  "name": "acme-portal",
+  "version": "2.1.4",
+  "dependencies": {
+    "@acme/internal-auth": "1.4.2",
+    "@acme/build-tools": "3.8.1"
+  }
+}

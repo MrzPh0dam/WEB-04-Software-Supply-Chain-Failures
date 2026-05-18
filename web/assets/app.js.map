@@ -1,0 +1,13 @@
+{
+  "version":3,
+  "sources":[
+    "webpack://acme/src/config.js",
+    "webpack://acme/src/build/build-info.txt"
+  ],
+  "names":[],
+  "mappings":"",
+  "sourcesContent":[
+    "window.API_BASE='/api';\nwindow.INTERNAL_API='/api/release.php';\nwindow.DEBUG_TOKEN='debug-build-3821';",
+    "Build pipeline artifact reference"
+  ]
+}

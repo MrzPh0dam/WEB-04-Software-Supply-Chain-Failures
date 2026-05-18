@@ -1,0 +1,11 @@
+Build Pipeline: Jenkins
+Internal Registry: registry.acme.local
+
+WARNING:
+Do not expose source maps in production
+
+Developer debug token:
+debug-build-3821
+
+Internal release API:
+/api/release.php
